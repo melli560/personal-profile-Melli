@@ -77,6 +77,7 @@ include '../../database/connection.php';
         </section>
     </main>
 
+
     <script src="../../template/assets/js/bootstrap.bundle.min.js"></script>
     <script src="../../template/assets/js/main.js"></script>
 </body>
