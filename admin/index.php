@@ -1,3 +1,14 @@
+<?php
+session_start();
+
+// Proteksi halaman jika belum login akan otomatis ke halam login
+if (!isset($_SESSION['login'])) {
+
+  header("location: pages/login/index.php");
+  exit();
+}
+?>
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -74,6 +85,10 @@
             break;
           case 'portfolio-update';
             include 'pages/portfolio/update.php';
+            break;
+
+          default:
+            include 'pages/dashbord.php';
             break;
         }
         ?>
